@@ -1,0 +1,269 @@
+.landing-page {
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(16, 48, 30, 0.58), rgba(16, 48, 30, 0.58)),
+    url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=1800&q=85')
+      center / cover no-repeat;
+  display: grid;
+  place-items: center;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.landing-overlay {
+  max-width: 780px;
+}
+
+.landing-overlay h1 {
+  margin: 0;
+  font-size: clamp(48px, 8vw, 82px);
+  line-height: 1;
+}
+
+.landing-overlay > p {
+  font-size: 22px;
+  margin: 20px 0 28px;
+}
+
+.get-started,
+.primary-button,
+.secondary-button,
+.checkout-button {
+  display: inline-block;
+  border: 0;
+  border-radius: 6px;
+  padding: 12px 22px;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.get-started,
+.primary-button,
+.checkout-button {
+  background: #72b043;
+  color: white;
+}
+
+.about-us {
+  margin: 40px auto 0;
+  padding: 24px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #203328;
+}
+
+.about-us h2 {
+  margin-top: 0;
+}
+
+.about-us p {
+  line-height: 1.6;
+}
+
+.navbar {
+  height: 72px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #17452d;
+  color: white;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.cart-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 24px;
+  height: 24px;
+  margin-left: 4px;
+  border-radius: 999px;
+  background: #72b043;
+}
+
+.products-page,
+.cart-page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 36px 20px 60px;
+}
+
+.products-page h1,
+.cart-page h1 {
+  text-align: center;
+}
+
+.category-section {
+  margin-top: 40px;
+}
+
+.category-section h2 {
+  border-bottom: 2px solid #dce8d7;
+  padding-bottom: 10px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.product-card {
+  padding: 16px;
+  border: 1px solid #dde5da;
+  border-radius: 10px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(32, 51, 40, 0.08);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  margin: 14px 0 6px;
+}
+
+.price {
+  font-weight: 800;
+  color: #397b45;
+}
+
+.product-card button,
+.quantity-controls button,
+.delete-button {
+  border: 0;
+  border-radius: 5px;
+  padding: 9px 14px;
+  background: #397b45;
+  color: white;
+}
+
+.product-card button:disabled {
+  background: #9aaa9d;
+  cursor: not-allowed;
+}
+
+.cart-items {
+  display: grid;
+  gap: 14px;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 14px;
+  border: 1px solid #dde5da;
+  border-radius: 8px;
+  background: white;
+}
+
+.cart-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.cart-item-details h2 {
+  margin: 0 0 6px;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.quantity-controls button {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  font-size: 20px;
+}
+
+.item-total {
+  font-weight: 800;
+}
+
+.delete-button {
+  background: #b44b45;
+}
+
+.cart-summary {
+  margin-top: 24px;
+  text-align: right;
+}
+
+.cart-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.secondary-button {
+  background: #e8eee5;
+  color: #203328;
+}
+
+.empty-cart {
+  text-align: center;
+  padding: 40px;
+}
+
+.checkout-message {
+  color: #397b45;
+  font-weight: 800;
+}
+
+@media (max-width: 700px) {
+  .navbar {
+    height: auto;
+    padding: 16px;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-item {
+    grid-template-columns: 90px 1fr;
+  }
+
+  .cart-item img {
+    width: 90px;
+    height: 90px;
+  }
+
+  .delete-button {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
